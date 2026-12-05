@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 661 · **Forks**: 37 · **Open issues**: 261 · **Contributors**: 14
+- **Stars**: 662 · **Forks**: 37 · **Open issues**: 261 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-07 | 0 | 2 | 0 | 1 | 1 | 2 |
-| 360d | 2025-12-09 | 1 | 5 | 0 | 1 | 2 | 5 |
-| last720d | 2024-12-14 | 2 | 15 | 0 | 3 | 3 | 15 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-08 | 0 | 2 | 0 | 1 | 1 | 2 |
+| 360d | 2025-12-10 | 1 | 5 | 0 | 1 | 2 | 5 |
+| last720d | 2024-12-15 | 2 | 15 | 0 | 3 | 3 | 15 |
 
 ## Release assets
 
@@ -78,6 +78,16 @@ Lowest-scoring checks:
 | [imdl-v0.1.16-x86_64-pc-windows-msvc.zip](https://github.com/casey/intermodal/releases/download/v0.1.16/imdl-v0.1.16-x86_64-pc-windows-msvc.zip) | 1.6 MiB | `native/win/x64` |
 | [imdl-v0.1.16-x86_64-unknown-linux-musl.tar.gz](https://github.com/casey/intermodal/releases/download/v0.1.16/imdl-v0.1.16-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/intermodal). **10** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.1.16` | ✅ latest |
+| Nix unstable | `0.1.16` | ✅ latest |
+| Void | `0.1.13` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for intermodal lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `intermodal` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +97,4 @@ Install metadata for intermodal lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:39:28Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T01:25:32Z._
