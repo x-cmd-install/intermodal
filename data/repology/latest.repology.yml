@@ -108,6 +108,17 @@
     - xrelkd@github
   licenses:
     - CC0-1.0
+- repo: nix_stable_26_11
+  srcname: intermodal
+  visiblename: intermodal
+  version: 0.1.16
+  origversion: null
+  status: newest
+  summary: User-friendly and featureful command-line BitTorrent metainfo utility
+  maintainers:
+    - xrelkd@github
+  licenses:
+    - CC0-1.0
 - repo: nix_unstable
   srcname: intermodal
   visiblename: intermodal
@@ -130,7 +141,7 @@
     - intermodal-bash-completion
   visiblename: intermodal
   version: 0.1.14
-  origversion: 0.1.14-1.66
+  origversion: 0.1.14-1.70
   status: outdated
   summary: User-friendly and featureful CLI BitTorrent metainfo utility, written in Rust
   licenses:
