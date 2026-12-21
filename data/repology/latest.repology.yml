@@ -35,7 +35,7 @@
   binname: intermodal
   visiblename: net-p2p/intermodal
   version: 0.1.16
-  origversion: 0.1.16_5
+  origversion: 0.1.16_6
   status: newest
   summary: CL utility for BitTorrent torrent file creation, verification, etc
   maintainers:
