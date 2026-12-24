@@ -167,6 +167,30 @@
   summary: A command-line utility for BitTorrent torrent file creation, verification, and more
   maintainers:
     - flosnvjx@github
+- repo: vaur
+  srcname: intermodal
+  binname: intermodal
+  visiblename: intermodal
+  version: 0.1.16
+  origversion: 0.1.16-1
+  status: newest
+  summary: User-friendly and featureful CLI BitTorrent metainfo utility, written in Rust
+  maintainers:
+    - murlakatamenka@aur
+  licenses:
+    - custom:CC0
+- repo: vaur
+  srcname: intermodal-bin
+  binname: intermodal-bin
+  visiblename: intermodal-bin
+  version: 0.1.16
+  origversion: 0.1.16-1
+  status: newest
+  summary: User-friendly and featureful CLI BitTorrent metainfo utility, written in Rust
+  maintainers:
+    - murlakatamenka@aur
+  licenses:
+    - custom:CC0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: intermodal
